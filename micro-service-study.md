@@ -1,1 +1,36 @@
-![슬라이드1](../docs/슬라이드1)
+
+# what is micro service : (https://github.com/capstoneKookmin/capstone/blob/master/docs/what_is_MS.pdf)) #
+
+***
+## why we need docker and cloud ##
+
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C1.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C2.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C3.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C4.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C5.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C6.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C7.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C8.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C9.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C10.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C11.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C12.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C13.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C14.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C15.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C16.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C17.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C18.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C19.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C20.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C21.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C22.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C23.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C24.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C25.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C26.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C27.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C28.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C29.PNG)
+![슬라이드1](https://github.com/capstoneKookmin/capstone/blob/master/docs/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C39.PNG)
