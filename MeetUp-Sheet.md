@@ -1,3 +1,5 @@
+# 1월 10일
+
 ## 슬라이드
 [유문상](https://www.slideshare.net/secret/pI73q6eN2qd4e2)
 
@@ -34,3 +36,12 @@ aws의 서비스들에 대해서 조사해 보기.
 * Messaging
   * SNS
 
+***
+
+# 1월 17일
+
+[aws 조사자료](https://www.slideshare.net/secret/jXv4NnWWI7Jz0j)
+
+**다음주까지 주제 하나씩 정하기!!**
+
+1. 지금은 어디에 쓸 지 애매한 서비스들도 하나씩 써 보는 쪽으로 서비스를 구상할 예정.
