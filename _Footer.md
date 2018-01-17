@@ -1,1 +1,1 @@
-푸터
+Stay hungry, Stay Foolish.
